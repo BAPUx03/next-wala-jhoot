@@ -1,3 +1,9 @@
+<div align="center">
+
+![Next Wala Jhoot](https://readme-typing-svg.demolab.com?font=Inter&size=26&pause=1200&color=7C3AED&center=true&vCenter=true&width=760&height=70&lines=Next%20Wala%20Jhoot;Professional+web+project)
+
+</div>
+
 # 🎂 Pakad Na Paoge - Birthday Roast Website
 
 A hilarious, interactive birthday website packed with games, roasts, quizzes, and pure bakchodi! Perfect for roasting your friends on their special day! 🤡🎉
